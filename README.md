@@ -1,6 +1,9 @@
-# Baby shower: getting here
+# publish_pages
 
-Directions and parking for Fatema & Murtaza's baby shower guests, served with GitHub Pages.
+Pages and small sites we publish with GitHub Pages. Each one lives in its own folder
+and is served at `https://murtzdhulz.github.io/publish_pages/<folder>/`.
+Every push to `main` redeploys automatically (`.github/workflows/deploy.yml`).
 
-- `index.html`: the page (Twinkle Twinkle theme, phone-first)
-- `map.jpg`: the marked-up map (blue = clubhouse stairs, red = parking)
+| Folder | What it is |
+| --- | --- |
+| `starry-baby-shower/` | Directions and parking for Fatema & Murtaza's baby shower guests |
