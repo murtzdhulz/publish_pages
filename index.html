@@ -1,0 +1,680 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#fbf5ea" />
+  <title>Getting Here · Fatema &amp; Murtaza's Baby Shower</title>
+  <meta name="description" content="How to find the clubhouse and where to park for Fatema &amp; Murtaza's baby shower." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%AD%90%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Great+Vibes&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    /* Twinkle Twinkle palette (shared with the gender-reveal board) */
+    :root {
+      --cream: #fbf5ea;
+      --paper: #fffcf6;
+      --gold: #c9973f;
+      --gold-light: #ecd08f;
+      --gold-deep: #a0702a;
+      --ink: #3a4566;
+      --ink-soft: #56627f;
+      --ink-faint: #7d86a0;
+      --rust: #b35f34;
+      --pink: #f4b3c1;
+      --pink-deep: #d9768f;
+      --pink-ink: #b8506c;
+      --pink-soft: #fde7ec;
+      --blue: #afc6ec;
+      --blue-deep: #7495cf;
+      --blue-ink: #4867a6;
+      --blue-soft: #e5edfa;
+      --map-red: #9b1c0c;
+
+      --script: "Great Vibes", "Snell Roundhand", cursive;
+      --serif: "Cormorant Garamond", "Iowan Old Style", Georgia, serif;
+      --sans: "Nunito Sans", "Avenir Next", system-ui, sans-serif;
+      color-scheme: light;
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: var(--cream);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 17px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    /* paper texture + soft pink/blue washes, painted over the full page height */
+    html { background: var(--cream); }
+    body {
+      background:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.62  0 0 0 0 0.55  0 0 0 0 0.42  0 0 0 0.08 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),
+        radial-gradient(ellipse 120% 900px at 0% 0%, rgba(175, 198, 236, 0.32), transparent 70%),
+        radial-gradient(ellipse 120% 900px at 100% 0%, rgba(244, 179, 193, 0.32), transparent 70%),
+        radial-gradient(ellipse 120% 900px at 0% 100%, rgba(244, 179, 193, 0.22), transparent 70%),
+        radial-gradient(ellipse 120% 900px at 100% 100%, rgba(175, 198, 236, 0.22), transparent 70%),
+        var(--cream);
+      background-repeat: repeat, no-repeat, no-repeat, no-repeat, no-repeat;
+    }
+
+    /* ── hero ── */
+    .hero {
+      position: relative;
+      padding: 120px 20px 28px;
+      text-align: center;
+      overflow: hidden;
+    }
+    .cloud { position: absolute; pointer-events: none; height: auto; }
+    .hanging-star {
+      position: absolute;
+      top: -2px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      filter: drop-shadow(0 5px 5px rgba(160, 112, 42, 0.25));
+      pointer-events: none;
+    }
+    .hanging-string {
+      display: block;
+      width: 1.5px;
+      background: linear-gradient(180deg, rgba(201, 151, 63, 0.4), #c9973f);
+    }
+
+    .moon {
+      position: absolute;
+      right: 5%;
+      top: 92px;
+      width: 46px;
+      filter: drop-shadow(0 8px 12px rgba(201, 151, 63, 0.3));
+      animation: bob 7s ease-in-out infinite;
+    }
+    @keyframes bob {
+      0%, 100% { transform: translateY(0) rotate(-4deg); }
+      50% { transform: translateY(-8px) rotate(2deg); }
+    }
+
+    .parents {
+      position: relative;
+      font-weight: 700;
+      font-size: 13px;
+      letter-spacing: 0.32em;
+      text-transform: uppercase;
+      color: var(--ink-faint);
+    }
+    .title-script {
+      position: relative;
+      font-family: var(--script);
+      font-weight: 400;
+      font-size: clamp(50px, 14vw, 96px);
+      line-height: 1.1;
+      margin: 4px 0 0;
+      padding: 0 12px;
+      background: linear-gradient(180deg, #f0d48c 0%, #cf9d46 55%, #a8742a 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      filter: drop-shadow(0 2px 0 rgba(255, 255, 255, 0.8)) drop-shadow(0 5px 8px rgba(168, 116, 42, 0.22));
+    }
+    .title-serif {
+      position: relative;
+      font-family: var(--serif);
+      font-weight: 700;
+      font-size: clamp(30px, 9vw, 52px);
+      line-height: 1;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-soft);
+      margin-top: -2px;
+    }
+    .ribbon {
+      position: relative;
+      display: inline-block;
+      margin-top: 16px;
+      padding: 9px 40px;
+      font-weight: 700;
+      font-size: 12.5px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #4a3d55;
+      background:
+        linear-gradient(180deg, rgba(255, 255, 255, 0.35), rgba(255, 255, 255, 0) 60%),
+        linear-gradient(90deg, #f3bcc7, #f7cdd5 50%, #f3bcc7);
+      clip-path: polygon(0 0, 100% 0, calc(100% - 16px) 50%, 100% 100%, 0 100%, 16px 50%);
+    }
+
+    .divider {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      max-width: 320px;
+      margin: 22px auto 0;
+    }
+    .divider-line {
+      flex: 1;
+      height: 1.5px;
+      background: linear-gradient(90deg, rgba(201, 151, 63, 0), rgba(201, 151, 63, 0.8), rgba(201, 151, 63, 0));
+    }
+
+    /* ── address + map buttons ── */
+    .address {
+      position: relative;
+      margin-top: 18px;
+      font-family: var(--serif);
+      font-style: italic;
+      font-weight: 500;
+      font-size: 24px;
+      color: var(--rust);
+    }
+    .address small {
+      display: block;
+      font-family: var(--sans);
+      font-style: normal;
+      font-size: 14px;
+      color: var(--ink-faint);
+      letter-spacing: 0.04em;
+    }
+    .btn-row, .divider, h1 { position: relative; }
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 18px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 13.5px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .btn-gold {
+      color: #fff;
+      background: linear-gradient(180deg, #e2b862, #c18a35);
+      box-shadow: 0 8px 18px rgba(160, 112, 42, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.5);
+      text-shadow: 0 1px 1px rgba(120, 80, 20, 0.35);
+    }
+    .btn-quiet {
+      color: var(--ink-soft);
+      background: rgba(255, 255, 255, 0.7);
+      border: 1px solid rgba(201, 151, 63, 0.45);
+    }
+    .btn:hover { transform: translateY(-2px); }
+
+    /* ── content ── */
+    main {
+      position: relative;
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 0 16px 40px;
+    }
+    .card {
+      position: relative;
+      margin-top: 26px;
+      padding: 26px 22px 24px;
+      border-radius: 26px;
+      background: linear-gradient(180deg, rgba(255, 252, 246, 0.94), rgba(255, 252, 246, 0.8));
+      border: 1px solid rgba(201, 151, 63, 0.28);
+      box-shadow: 0 14px 34px rgba(120, 90, 40, 0.08);
+    }
+    .card-kicker {
+      font-family: var(--script);
+      font-size: 30px;
+      line-height: 1;
+      color: var(--gold);
+    }
+    .card h2 {
+      margin: 2px 0 6px;
+      font-family: var(--serif);
+      font-weight: 700;
+      font-size: 32px;
+      line-height: 1.1;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--ink);
+    }
+    .lede {
+      margin: 0 0 6px;
+      color: var(--ink-soft);
+    }
+
+    ol.steps {
+      list-style: none;
+      margin: 16px 0 0;
+      padding: 0;
+      counter-reset: step;
+    }
+    ol.steps > li {
+      position: relative;
+      counter-increment: step;
+      padding: 0 0 18px 52px;
+      min-height: 40px;
+    }
+    ol.steps > li:last-child { padding-bottom: 0; }
+    ol.steps > li::before {
+      content: counter(step);
+      position: absolute;
+      left: 0;
+      top: -4px;
+      width: 38px;
+      height: 38px;
+      display: grid;
+      place-items: center;
+      padding-top: 3px;
+      font-family: var(--serif);
+      font-weight: 700;
+      font-size: 17px;
+      color: #6b4a16;
+      background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23F6DD9B'/%3E%3Cstop offset='.45' stop-color='%23DDAE57'/%3E%3Cstop offset='1' stop-color='%23B07D2E'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpolygon points='50,10 61.8,37.8 91.8,40.4 69,60.2 75.9,89.6 50,74 24.1,89.6 31,60.2 8.2,40.4 38.2,37.8' fill='url(%23g)' stroke='url(%23g)' stroke-width='8' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
+    }
+    /* connecting dotted line between step stars */
+    ol.steps > li:not(:last-child)::after {
+      content: "";
+      position: absolute;
+      left: 18.5px;
+      top: 38px;
+      bottom: 2px;
+      border-left: 2px dotted rgba(201, 151, 63, 0.5);
+    }
+    .step-title {
+      display: block;
+      font-weight: 800;
+      color: var(--ink);
+    }
+    .step-body { color: var(--ink-soft); }
+    .hl-blue {
+      font-weight: 700;
+      color: var(--blue-ink);
+      background: var(--blue-soft);
+      padding: 0 6px;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+    .hl-red {
+      font-weight: 700;
+      color: var(--map-red);
+      background: #f8e3df;
+      padding: 0 6px;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+
+    /* door code */
+    .code {
+      margin: 12px 0 4px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .code-digits {
+      display: inline-flex;
+      gap: 5px;
+    }
+    .code-digits span {
+      display: grid;
+      place-items: center;
+      width: 34px;
+      height: 44px;
+      border-radius: 10px;
+      font-family: var(--serif);
+      font-weight: 700;
+      font-size: 28px;
+      line-height: 1;
+      color: var(--ink);
+      background: linear-gradient(180deg, #fff, #f6eedd);
+      border: 1.5px solid rgba(201, 151, 63, 0.55);
+      box-shadow: 0 3px 0 rgba(201, 151, 63, 0.35);
+    }
+    .code-digits span.hash {
+      color: #fff;
+      background: linear-gradient(180deg, #e2b862, #c18a35);
+      border-color: #b8842f;
+    }
+
+    /* map */
+    figure.map {
+      margin: 26px 0 0;
+    }
+    .map-frame {
+      position: relative;
+      display: block;
+      padding: 8px;
+      border-radius: 22px;
+      background: linear-gradient(135deg, #f6dd9b, #ddae57 45%, #b07d2e);
+      box-shadow: 0 14px 34px rgba(120, 90, 40, 0.18);
+    }
+    .map-frame img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 15px;
+    }
+    .map-zoom {
+      position: absolute;
+      right: 18px;
+      top: 18px;
+      font: 700 11px var(--sans);
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink-soft);
+      background: rgba(255, 252, 246, 0.92);
+      border: 1px solid rgba(201, 151, 63, 0.45);
+      padding: 6px 12px;
+      border-radius: 999px;
+    }
+    .legend {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px 18px;
+      margin-top: 14px;
+      font-size: 14.5px;
+      color: var(--ink-soft);
+    }
+    .legend span { display: inline-flex; align-items: center; gap: 8px; }
+    .swatch {
+      width: 26px;
+      height: 10px;
+      border-radius: 6px;
+    }
+    .swatch.blue { background: #0b46b8; }
+    .swatch.red { background: var(--map-red); }
+
+    /* warning callout */
+    .callout {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      margin: 10px 0 4px;
+      padding: 12px 14px;
+      border-radius: 16px;
+      background: var(--pink-soft);
+      border: 1px solid rgba(217, 118, 143, 0.45);
+      color: var(--pink-ink);
+      font-size: 15.5px;
+    }
+    .callout b { color: #9c3a55; }
+    .callout svg { flex: none; margin-top: 2px; }
+
+    .tag {
+      display: inline-block;
+      margin-left: 6px;
+      padding: 1px 9px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      vertical-align: 2px;
+    }
+    .tag-first { background: var(--blue-soft); color: var(--blue-ink); }
+    .tag-next { background: var(--pink-soft); color: var(--pink-ink); }
+    .tag-last { background: #f3ead6; color: var(--gold-deep); }
+
+    footer {
+      position: relative;
+      text-align: center;
+      padding: 10px 20px 70px;
+      overflow: hidden;
+    }
+    footer .see-you {
+      font-family: var(--script);
+      font-size: 46px;
+      line-height: 1.1;
+      color: var(--gold);
+    }
+    footer .sig {
+      margin-top: 4px;
+      font-weight: 700;
+      font-size: 12px;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: var(--ink-faint);
+    }
+
+    .twinkle {
+      position: absolute;
+      line-height: 0;
+      pointer-events: none;
+      animation: twinkle 4s ease-in-out infinite;
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.25; transform: scale(0.75); }
+      50% { opacity: 1; transform: scale(1.1); }
+    }
+
+    @media (min-width: 700px) {
+      body { font-size: 18px; }
+      .hero { padding-top: 150px; }
+      .moon { right: 16%; top: 120px; width: 72px; }
+      .card { padding: 32px 34px 30px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .moon, .twinkle { animation: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- shared SVG defs: watercolor filter + gradients from the gender-reveal board -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <filter id="watercolor" x="-15%" y="-15%" width="130%" height="130%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="3" seed="4" result="warp" />
+        <feDisplacementMap in="SourceGraphic" in2="warp" scale="16" xChannelSelector="R" yChannelSelector="G" result="shape" />
+        <feGaussianBlur in="shape" stdDeviation="1.2" result="soft" />
+        <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="2" seed="11" result="mottle" />
+        <feColorMatrix in="mottle" type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1.6 -0.75" result="blots" />
+        <feComposite in="blots" in2="soft" operator="in" result="blotsIn" />
+        <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="1" seed="9" result="grain" />
+        <feColorMatrix in="grain" type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  7 0 0 0 -4.6" result="specks" />
+        <feComposite in="specks" in2="soft" operator="in" result="specksIn" />
+        <feMerge><feMergeNode in="soft" /><feMergeNode in="blotsIn" /><feMergeNode in="specksIn" /></feMerge>
+      </filter>
+      <radialGradient id="cloud-blue" cx="45%" cy="40%" r="70%">
+        <stop offset="0%" stop-color="#E4ECF8" /><stop offset="55%" stop-color="#B9CDEB" /><stop offset="100%" stop-color="#8FAAD8" />
+      </radialGradient>
+      <radialGradient id="cloud-pink" cx="45%" cy="40%" r="70%">
+        <stop offset="0%" stop-color="#FCE6EA" /><stop offset="55%" stop-color="#F4BCC6" /><stop offset="100%" stop-color="#E595A6" />
+      </radialGradient>
+      <radialGradient id="cloud-white" cx="45%" cy="35%" r="70%">
+        <stop offset="0%" stop-color="#FFFFFF" /><stop offset="70%" stop-color="#EEF2FA" /><stop offset="100%" stop-color="#D5DFF0" />
+      </radialGradient>
+      <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#F6DD9B" /><stop offset="45%" stop-color="#DDAE57" /><stop offset="100%" stop-color="#B07D2E" />
+      </linearGradient>
+      <linearGradient id="moon" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#FBE3A0" /><stop offset="60%" stop-color="#EDC06A" /><stop offset="100%" stop-color="#D49D45" />
+      </linearGradient>
+      <symbol id="star" viewBox="0 0 100 100">
+        <polygon points="50,10 61.8,37.8 91.8,40.4 69,60.2 75.9,89.6 50,74 24.1,89.6 31,60.2 8.2,40.4 38.2,37.8" fill="url(#gold)" stroke="url(#gold)" stroke-width="8" stroke-linejoin="round" />
+        <polygon points="46,34 49.5,43.1 59.3,43.7 51.7,49.9 54.2,59.3 46,54 37.8,59.3 40.3,49.9 32.7,43.7 42.5,43.1" fill="#FFF6DA" opacity="0.55" />
+      </symbol>
+      <symbol id="cloud-a" viewBox="0 0 400 240">
+        <g filter="url(#watercolor)"><circle cx="90" cy="150" r="70"/><circle cx="170" cy="110" r="85"/><circle cx="265" cy="120" r="75"/><circle cx="330" cy="160" r="55"/><circle cx="60" cy="180" r="45"/><circle cx="200" cy="175" r="70"/><circle cx="300" cy="185" r="45"/></g>
+      </symbol>
+      <symbol id="cloud-b" viewBox="0 0 400 240">
+        <g filter="url(#watercolor)"><circle cx="80" cy="140" r="60"/><circle cx="150" cy="100" r="72"/><circle cx="235" cy="95" r="80"/><circle cx="315" cy="135" r="62"/><circle cx="120" cy="175" r="55"/><circle cx="230" cy="170" r="62"/><circle cx="345" cy="180" r="38"/></g>
+      </symbol>
+      <symbol id="cloud-c" viewBox="0 0 400 240">
+        <g filter="url(#watercolor)"><circle cx="70" cy="160" r="50"/><circle cx="130" cy="125" r="65"/><circle cx="205" cy="105" r="78"/><circle cx="285" cy="130" r="62"/><circle cx="340" cy="165" r="45"/><circle cx="180" cy="175" r="60"/><circle cx="260" cy="180" r="50"/></g>
+      </symbol>
+    </defs>
+  </svg>
+
+  <header class="hero">
+    <!-- watercolor clouds: blue top-left, pink top-right, like the invite -->
+    <svg class="cloud" style="left:-90px;top:-80px;width:300px" aria-hidden="true"><use href="#cloud-a" fill="url(#cloud-blue)" /></svg>
+    <svg class="cloud" style="left:-60px;top:40px;width:190px;opacity:.9" aria-hidden="true"><use href="#cloud-b" fill="url(#cloud-white)" /></svg>
+    <svg class="cloud" style="right:-90px;top:-70px;width:310px" aria-hidden="true"><use href="#cloud-b" fill="url(#cloud-pink)" /></svg>
+    <svg class="cloud" style="right:-50px;top:52px;width:180px;opacity:.9" aria-hidden="true"><use href="#cloud-c" fill="url(#cloud-white)" /></svg>
+    <svg class="cloud" style="left:-130px;top:330px;width:240px;opacity:.85" aria-hidden="true"><use href="#cloud-b" fill="url(#cloud-pink)" /></svg>
+    <svg class="cloud" style="right:-140px;top:380px;width:240px;opacity:.85" aria-hidden="true"><use href="#cloud-c" fill="url(#cloud-blue)" /></svg>
+
+    <div class="hanging-star" style="left:30%;animation-delay:0s" aria-hidden="true"><span class="hanging-string" style="height:58px"></span><svg width="28" height="28" style="margin-top:-3px"><use href="#star" /></svg></div>
+    <div class="hanging-star" style="left:40%;animation-delay:1.2s" aria-hidden="true"><span class="hanging-string" style="height:84px"></span><svg width="22" height="22" style="margin-top:-3px"><use href="#star" /></svg></div>
+    <div class="hanging-star" style="left:60%;animation-delay:.6s" aria-hidden="true"><span class="hanging-string" style="height:70px"></span><svg width="24" height="24" style="margin-top:-3px"><use href="#star" /></svg></div>
+    <div class="hanging-star" style="left:69%;animation-delay:1.8s" aria-hidden="true"><span class="hanging-string" style="height:46px"></span><svg width="30" height="30" style="margin-top:-3px"><use href="#star" /></svg></div>
+
+    <svg class="moon" viewBox="0 0 200 200" aria-hidden="true">
+      <path d="M128 18 A88 88 0 1 0 182 150 A72 72 0 1 1 128 18 Z" fill="url(#moon)" stroke="#C99645" stroke-width="2" stroke-opacity="0.5" />
+      <path d="M58 104 Q70 114 82 104" fill="none" stroke="#7A5524" stroke-width="3.2" stroke-linecap="round" />
+      <path d="M60 106 l-4 5 M66 110 l-2 6 M74 110 l1 6 M80 107 l4 5" stroke="#7A5524" stroke-width="2" stroke-linecap="round" />
+      <path d="M82 138 Q92 146 102 138" fill="none" stroke="#7A5524" stroke-width="3" stroke-linecap="round" />
+      <ellipse cx="66" cy="128" rx="11" ry="7" fill="#F2A0A0" opacity="0.55" />
+    </svg>
+
+    <div class="parents">Fatema &amp; Murtaza</div>
+    <h1 style="margin:0">
+      <div class="title-script">Twinkle Twinkle</div>
+      <div class="title-serif">Getting Here</div>
+    </h1>
+    <div class="ribbon">Directions &amp; parking for the baby shower</div>
+
+    <div class="divider" aria-hidden="true">
+      <span class="divider-line"></span>
+      <svg width="20" height="18" viewBox="0 0 24 22"><path d="M12 21 C5 15 1 11 1 6.5 A5.5 5.5 0 0 1 12 4 A5.5 5.5 0 0 1 23 6.5 C23 11 19 15 12 21Z" fill="url(#gold)" /></svg>
+      <span class="divider-line"></span>
+    </div>
+
+    <div class="address">
+      620 Veterans Blvd
+      <small>Redwood City, CA</small>
+    </div>
+    <div class="btn-row">
+      <a class="btn btn-gold" href="https://www.google.com/maps/search/?api=1&amp;query=620+Veterans+Blvd%2C+Redwood+City%2C+CA" target="_blank" rel="noopener">Google Maps</a>
+      <a class="btn btn-quiet" href="https://maps.apple.com/?q=620+Veterans+Blvd,+Redwood+City,+CA" target="_blank" rel="noopener">Apple Maps</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Getting to the clubhouse -->
+    <section class="card" id="clubhouse">
+      <div class="card-kicker">First things first</div>
+      <h2>Finding the Clubhouse</h2>
+      <p class="lede">The clubhouse is reached by a staircase right next to our garage entrance, marked in <span class="hl-blue">blue</span> on the map below.</p>
+
+      <ol class="steps">
+        <li>
+          <span class="step-title">Head to the 620 Veterans Blvd garage entrance</span>
+          <span class="step-body">Once you've parked (see parking below), walk over to the entrance of the 620 Veterans Blvd parking garage.</span>
+        </li>
+        <li>
+          <span class="step-title">Find the staircase on the left</span>
+          <span class="step-body">The staircase is right next to the garage entrance, on its left side. Take the stairs up to the door.</span>
+        </li>
+        <li>
+          <span class="step-title">Enter the door code</span>
+          <span class="step-body">Type this code on the keypad and the door will open:</span>
+          <div class="code">
+            <div class="code-digits" aria-label="Door code: 6 7 0 6 8 8 pound">
+              <span>6</span><span>7</span><span>0</span><span>6</span><span>8</span><span>8</span><span class="hash">#</span>
+            </div>
+          </div>
+        </li>
+        <li>
+          <span class="step-title">The clubhouse is on your right</span>
+          <span class="step-body">Step inside and it's right there to your right. Come on in!</span>
+        </li>
+      </ol>
+
+    </section>
+
+    <!-- 0. The map, shared by both sections -->
+    <section class="card" id="map">
+      <div class="card-kicker">The lay of the land</div>
+      <h2>The Map</h2>
+      <p class="lede">The <span class="hl-blue">blue</span> mark is the staircase up to the clubhouse. Everything in <span class="hl-red">red</span> is where you can park.</p>
+      <figure class="map" style="margin-top:16px">
+        <a class="map-frame" href="map.jpg" target="_blank" rel="noopener" aria-label="Open the map full size">
+          <img src="map.jpg" width="1320" height="1419" loading="lazy"
+               alt="Map of the area around 620 Veterans Blvd. The clubhouse staircase is marked in blue, next to the garage driveway off Veterans Blvd. Parking areas are marked in red: the garage driveway, Veterans Blvd, Winslow St, and the side streets off Winslow." />
+          <span class="map-zoom">Tap to zoom</span>
+        </a>
+        <figcaption class="legend">
+          <span><i class="swatch blue"></i>Stairs to the clubhouse</span>
+          <span><i class="swatch red"></i>Where to park</span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- 2. Parking -->
+    <section class="card" id="parking">
+      <div class="card-kicker">Where to leave the car</div>
+      <h2>Parking</h2>
+      <p class="lede">Everything marked in <span class="hl-red">red</span> on the map above is fair game. Please try these in order:</p>
+
+      <ol class="steps">
+        <li>
+          <span class="step-title">620 Veterans Blvd garage <span class="tag tag-first">First choice</span></span>
+          <span class="step-body">Our building's parking garage. Look here first.</span>
+        </li>
+        <li>
+          <span class="step-title">630 Veterans Blvd garage <span class="tag tag-next">If 620 is full</span></span>
+          <span class="step-body">The building right across from ours.</span>
+          <div class="callout" role="note">
+            <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#d9768f" /><rect x="10.8" y="5.5" width="2.4" height="8.5" rx="1.2" fill="#fff" /><circle cx="12" cy="17.5" r="1.5" fill="#fff" /></svg>
+            <span>Please <b>don't park in Tour spots or Leasing Office spots</b>. Those aren't allowed for guests.</span>
+          </div>
+        </li>
+        <li>
+          <span class="step-title">Street parking <span class="tag tag-last">Last option</span></span>
+          <span class="step-body">If both garages are full, park on <b>Veterans Blvd</b> or on <b>Winslow St</b> and the side streets off it (like Alden St and Samson St).</span>
+        </li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>
+    <svg class="cloud" style="left:-90px;bottom:-60px;width:260px" aria-hidden="true"><use href="#cloud-c" fill="url(#cloud-pink)" /></svg>
+    <svg class="cloud" style="right:-90px;bottom:-60px;width:260px" aria-hidden="true"><use href="#cloud-a" fill="url(#cloud-blue)" /></svg>
+    <div class="see-you">See you soon!</div>
+    <div class="sig">With love, Fatema &amp; Murtaza</div>
+  </footer>
+
+  <script>
+    // A few twinkling stars, scattered in the hero and footer (decorative only).
+    (function () {
+      var colors = ["url(#gold)", "url(#gold)", "#F2A9B8", "#9FBCE6", "url(#gold)"];
+      var s = 7;
+      function rnd() { s = (s * 1664525 + 1013904223) >>> 0; return s / 4294967296; }
+      function scatter(el, n, avoid) {
+        var placed = 0, guard = 0;
+        while (placed < n && guard++ < 500) {
+          var x = rnd() * 100, y = rnd() * 100;
+          if (avoid(x, y)) continue;
+          var size = 8 + rnd() * 12;
+          var span = document.createElement("span");
+          span.className = "twinkle";
+          span.style.left = x + "%";
+          span.style.top = y + "%";
+          span.style.animationDelay = (rnd() * 5).toFixed(2) + "s";
+          span.style.animationDuration = (2.8 + rnd() * 3).toFixed(2) + "s";
+          span.setAttribute("aria-hidden", "true");
+          var c = colors[Math.floor(rnd() * colors.length)];
+          span.innerHTML = '<svg width="' + size + '" height="' + size + '" viewBox="0 0 100 100"><polygon points="50,10 61.8,37.8 91.8,40.4 69,60.2 75.9,89.6 50,74 24.1,89.6 31,60.2 8.2,40.4 38.2,37.8" fill="' + c + '" stroke="' + c + '" stroke-width="8" stroke-linejoin="round"/></svg>';
+          el.appendChild(span);
+          placed++;
+        }
+      }
+      scatter(document.querySelector(".hero"), 14, function (x, y) { return x > 14 && x < 86 && y > 22; });
+      scatter(document.querySelector("footer"), 6, function (x, y) { return x > 22 && x < 78; });
+    })();
+  </script>
+</body>
+</html>
